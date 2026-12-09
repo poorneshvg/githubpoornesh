@@ -40,7 +40,7 @@
             <input type="password" id="password" name="password" placeholder="Enter password" required>
 <br>
             <button type="submit">Login</button>
-
+<br>
         </form>
 
     </section>
@@ -61,7 +61,10 @@
                 <legend>Travel Information</legend>
 
                 <label for="days">Number of Days:</label>
-                <input type="number" id="days" name="days" days="1" required>
+                <input type="number" id="days" name="days" min="1" required>
+<br>
+                <label for="members">Total members:</label>
+                <input type="number" id="members" name="members" min="1" required>
 <br>
                 <label for="from">From:</label>
                 <input type="text" id="from" name="from" placeholder="Starting Location" required>
@@ -73,7 +76,7 @@
                 <input type="number" id="budget" name="budget" placeholder="Enter Your Budget" required>
 <br>
                 <label for="transport">Mode of Transport:</label>
-
+<br>
                 <select id="transport" name="transport" required>
                     <option value="">Select Transport</option>
                     <option value="Bus">Bus</option>
@@ -236,4 +239,4 @@
 
 </body>
 
-</html>                                                                                          
+</html>

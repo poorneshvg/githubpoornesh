@@ -1,229 +1,423 @@
-/* GENERAL STYLING */
+/* ==========================================
+   IND TRIPS - PREMIUM TRAVEL WEBSITE
+   Modern Blue & Turquoise Theme
+========================================== */
+
+
+/* GOOGLE FONTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+/* UNIVERSAL SETTINGS */
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Poppins', Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
     scroll-behavior: smooth;
 }
 
+
+/* BODY BACKGROUND */
+
 body {
-    background: #f4f8fb;
-    color: #263238;
-    line-height: 1.7;
+    background: linear-gradient(
+        135deg,
+        #061b36,
+        #073b5c,
+        #075b75,
+        #062d4a
+    );
+
+    background-attachment: fixed;
+    color: #ffffff;
+    padding: 25px;
+    min-height: 100vh;
 }
 
 
 /* HEADER */
 
 header {
-    background: linear-gradient(135deg, #00695c, #009688, #26a69a);
-    color: white;
-    text-align: center;
-    padding: 65px 20px;
+    background: linear-gradient(
+        110deg,
+        #087fa5,
+        #05b9c8,
+        #24d6ad
+    );
+
+    padding: 25px 40px;
+    border-radius: 18px;
+    margin-bottom: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 
 header h1 {
-    font-size: 55px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    text-transform: uppercase;
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    align-items: center;
 }
 
 header p {
-    font-size: 19px;
-    margin-top: 10px;
-    letter-spacing: 1px;
+    color: #e0ffff;
+    font-size: 14px;
+    font-weight: 500;
 }
 
 
-/* MAIN SECTIONS */
+/* ALL MAIN SECTIONS */
 
 section {
-    background: white;
-    max-width: 900px;
-    margin: 45px auto;
+    max-width: 1200px;
+    margin: 25px auto;
     padding: 35px;
-    border-radius: 18px;
-    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+
+    background: linear-gradient(
+        135deg,
+        rgba(13, 111, 151, 0.95),
+        rgba(5, 72, 110, 0.95)
+    );
+
+    border: 1px solid rgba(94, 230, 240, 0.45);
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+    transition: 0.3s ease;
 }
 
+
+/* SECTION HOVER */
+
+section:hover {
+    box-shadow: 0 12px 35px rgba(0, 220, 220, 0.18);
+    transform: translateY(-3px);
+}
+
+
+/* SECTION HEADINGS */
+
 section h2 {
-    color: #00796b;
-    font-size: 30px;
-    text-align: center;
+    color: #a8ffe8;
+    font-size: 28px;
+    font-weight: 800;
     margin-bottom: 12px;
 }
 
+section h3 {
+    color: #63f4d2;
+    font-size: 21px;
+    margin-top: 28px;
+    margin-bottom: 15px;
+}
+
 section p {
-    text-align: center;
-    margin-bottom: 20px;
+    color: #e0f7ff;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
 }
 
 
-/* LOGIN PAGE */
+/* LOGIN SECTION */
 
 #login {
-    max-width: 500px;
-    border-top: 5px solid #009688;
+    max-width: 550px;
+    text-align: center;
+
+    background: linear-gradient(
+        145deg,
+        #087eaa,
+        #07516e,
+        #073c5e
+    );
 }
 
-form {
-    margin-top: 20px;
+#login h2 {
+    font-size: 30px;
+    color: #75ffe0;
 }
+
+#login form {
+    margin-top: 25px;
+    text-align: left;
+}
+
+
+/* FORM LABELS */
 
 label {
     display: block;
+    color: #b7fff0;
+    font-size: 14px;
     font-weight: 600;
-    margin-top: 18px;
-    margin-bottom: 7px;
-    color: #37474f;
+    margin: 15px 0 8px;
 }
+
+
+/* INPUT BOXES */
 
 input,
 select {
     width: 100%;
-    padding: 13px 15px;
-    border: 1px solid #cfd8dc;
-    border-radius: 9px;
+    padding: 14px 16px;
+
+    background: rgba(2, 32, 57, 0.8);
+
+    border: 1px solid #32c9d7;
+    border-radius: 10px;
+
+    color: #ffffff;
+    font-size: 14px;
+
     outline: none;
-    font-size: 15px;
-    background: #f9fcfc;
     transition: 0.3s;
 }
+
+
+/* PLACEHOLDER */
+
+input::placeholder {
+    color: #9bcbd7;
+}
+
+
+/* INPUT FOCUS */
 
 input:focus,
 select:focus {
-    border-color: #009688;
-    box-shadow: 0 0 8px rgba(0, 150, 136, 0.2);
+    border-color: #5dffca;
+
+    box-shadow: 0 0 12px rgba(67, 255, 210, 0.5);
+
+    background: #063957;
 }
 
 
-/* BUTTONS */
+/* SELECT OPTIONS */
 
-button {
-    width: 100%;
-    padding: 14px;
-    margin-top: 25px;
-    border: none;
-    border-radius: 9px;
-    background: linear-gradient(135deg, #00796b, #26a69a);
+select option {
+    background: #063957;
     color: white;
-    font-size: 17px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-button:hover {
-    background: linear-gradient(135deg, #004d40, #00897b);
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(0, 121, 107, 0.3);
 }
 
 
-/* TRIP DETAILS FIELDSET */
+/* FIELDSET */
 
 fieldset {
-    border: 2px solid #80cbc4;
-    border-radius: 13px;
+    border: 1px solid #39d9d5;
+    border-radius: 15px;
     padding: 25px;
-    margin-top: 20px;
-    background: #f7fffe;
 }
 
 legend {
-    font-size: 21px;
-    font-weight: bold;
-    color: #00796b;
+    color: #70ffe0;
+    font-size: 18px;
+    font-weight: 700;
     padding: 0 12px;
 }
 
 
-/* TRIP PLAN */
+/* BUTTON DESIGN */
 
-#trip-plan h3 {
-    color: #00796b;
-    font-size: 23px;
-    margin-top: 30px;
-    margin-bottom: 15px;
-    border-left: 5px solid #009688;
-    padding-left: 12px;
+button {
+    width: 100%;
+    padding: 15px;
+
+    margin-top: 25px;
+
+    background: linear-gradient(
+        100deg,
+        #00c6d7,
+        #20e3b2
+    );
+
+    color: #032c43;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
 }
 
-#trip-plan p {
-    text-align: left;
-    padding: 8px 12px;
-    background: #f4f8fb;
-    border-radius: 6px;
-    margin-bottom: 10px;
+
+/* BUTTON HOVER */
+
+button:hover {
+    background: linear-gradient(
+        100deg,
+        #29f0c1,
+        #00c6ff
+    );
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 8px 20px rgba(0, 255, 220, 0.35);
 }
 
 
-/* TABLE STYLING */
+/* TRIP DETAILS SECTION */
+
+#trip-details {
+    background: linear-gradient(
+        130deg,
+        #087fa5,
+        #075579,
+        #073b60
+    );
+}
+
+
+/* TRIP PLAN SECTION */
+
+#trip-plan {
+    background: linear-gradient(
+        135deg,
+        #087a98,
+        #075078,
+        #073555
+    );
+}
+
+
+/* TABLE DESIGN */
 
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 15px;
-    border-radius: 10px;
+
+    margin: 20px 0 30px;
+
+    background: rgba(3, 37, 63, 0.7);
+
+    border-radius: 12px;
     overflow: hidden;
-    background: white;
 }
+
+
+/* TABLE HEADINGS */
 
 th {
-    background: #00796b;
-    color: white;
-    padding: 15px;
-    text-align: center;
+    background: linear-gradient(
+        100deg,
+        #00a8c9,
+        #13c9b5
+    );
+
+    color: #032b43;
+
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 800;
 }
+
+
+/* TABLE DATA */
 
 td {
-    padding: 13px;
+    padding: 14px;
     text-align: center;
-    border-bottom: 1px solid #e0e0e0;
+
+    color: #e4ffff;
+    font-size: 14px;
+
+    border-bottom: 1px solid rgba(105, 224, 237, 0.2);
 }
 
-tr:nth-child(even) {
-    background: #e0f2f1;
-}
 
-tr:hover {
-    background: #b2dfdb;
-    transition: 0.3s;
+/* TABLE ROW HOVER */
+
+tr:hover td {
+    background: rgba(20, 207, 194, 0.18);
+    color: #ffffff;
 }
 
 
 /* EXPENSE LIST */
 
-#trip-plan ul {
-    background: #e0f2f1;
-    padding: 20px 20px 20px 45px;
-    border-radius: 10px;
+ul {
+    background: rgba(2, 37, 62, 0.65);
+
+    padding: 22px 45px;
+
+    border: 1px solid #25cfc9;
+    border-radius: 15px;
+
     margin-top: 15px;
 }
 
-#trip-plan li {
-    padding: 8px;
-    font-size: 16px;
-    font-weight: 500;
+li {
+    color: #d9ffff;
+    font-size: 15px;
+
+    padding: 9px 0;
+}
+
+li:last-child {
+    color: #69ffcf;
+    font-weight: 800;
+    font-size: 18px;
 }
 
 
 /* FOOTER */
 
 footer {
-    background: #004d40;
-    color: white;
+    background: linear-gradient(
+        100deg,
+        #06263f,
+        #075373,
+        #06263f
+    );
+
     text-align: center;
-    padding: 25px;
-    margin-top: 50px;
+
+    padding: 22px;
+
+    margin-top: 35px;
+
+    border-top: 2px solid #27d8ca;
+    border-radius: 12px;
 }
 
 footer p {
-    margin: 0;
-    font-size: 15px;
+    color: #a8fff0;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* SCROLLBAR DESIGN */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #061b36;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        #00c6d7,
+        #20e3b2
+    );
+
+    border-radius: 10px;
 }
 
 
@@ -231,183 +425,180 @@ footer p {
 
 @media screen and (max-width: 768px) {
 
-    header h1 {
-        font-size: 36px;
+    body {
+        padding: 12px;
     }
 
-    header p {
-        font-size: 16px;
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 26px;
     }
 
     section {
-        margin: 25px 12px;
         padding: 20px;
     }
 
     section h2 {
-        font-size: 24px;
+        font-size: 23px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
     }
 
     fieldset {
         padding: 15px;
     }
 
-    table {
-        font-size: 12px;
-    }
-
-    th,
-    td {
-        padding: 9px 5px;
+    button {
+        font-size: 14px;
     }
 
 }
-
-@media screen and (max-width: 400px) {
-
-    header h1 {
-        font-size: 29px;
-    }
-
-    section {
-        padding: 15px;
-    }
-
-    table {
-        font-size: 10px;
-    }
-
-}
-/* GOOGLE FONTS */
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
-
-
-/* BEAUTIFUL BACKGROUND */
-
-body {
-    font-family: 'Poppins', sans-serif;
-    background:
-        linear-gradient(rgba(5, 35, 45, 0.65), rgba(5, 35, 45, 0.65)),
-        url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee');
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;
-    background-repeat: no-repeat;
-}
-
-
-/* HEADER FONT STYLE */
+/* =================================
+   PREMIUM HEADER - IND TRIPS
+================================= */
 
 header {
-    background: linear-gradient(
-        135deg,
-        rgba(0, 77, 64, 0.95),
-        rgba(0, 150, 136, 0.85)
-    );
-    backdrop-filter: blur(10px);
+    background:
+        linear-gradient(
+            90deg,
+            rgba(2, 25, 50, 0.85),
+            rgba(0, 125, 145, 0.55),
+            rgba(0, 40, 65, 0.65)
+        ),
+        url("mountain.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 190px;
+    padding: 35px 45px;
+
+    border-radius: 20px;
+    margin-bottom: 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #36e4d0;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
+
+
+/* IND TRIPS HEADING */
 
 header h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: 65px;
+    font-size: 48px;
     font-weight: 800;
-    letter-spacing: 4px;
-    color: #ffffff;
-    text-shadow: 2px 4px 12px rgba(0, 0, 0, 0.4);
-}
 
-header p {
-    font-family: 'Poppins', sans-serif;
-    font-weight: 300;
-    color: #e0fff9;
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #ffe88a,
+        #42ffe0
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+
     letter-spacing: 2px;
 }
 
 
-/* GLASS EFFECT SECTIONS */
+/* TAGLINE */
 
-section {
-    background: rgba(255, 255, 255, 0.94);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.5);
-    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
-    border-radius: 20px;
-}
-
-
-/* SECTION HEADINGS */
-
-section h2 {
-    font-family: 'Playfair Display', serif;
-    color: #00695c;
-    font-size: 32px;
-    font-weight: 700;
-}
-
-
-/* SUB HEADINGS */
-
-section h3 {
-    font-family: 'Playfair Display', serif;
-    color: #008577;
-    font-size: 24px;
-}
-
-
-/* INPUT FONT */
-
-input,
-select {
-    font-family: 'Poppins', sans-serif;
+header p {
+    color: #ffffff;
     font-size: 15px;
-    color: #263238;
-}
-
-
-/* BUTTON FONT */
-
-button {
-    font-family: 'Poppins', sans-serif;
     font-weight: 600;
-    letter-spacing: 1px;
+
+    text-shadow: 0 2px 8px #001b2d;
+}
+/* HEADER DESIGN */
+
+header {
+    background:
+        linear-gradient(
+            120deg,
+            rgba(2, 25, 50, 0.75),
+            rgba(0, 125, 145, 0.55),
+            rgba(0, 40, 65, 0.75)
+        ),
+        url("mountain.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    min-height: 220px;
+    padding: 30px;
+
+    border-radius: 20px;
+    margin-bottom: 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    border: 1px solid #36e4d0;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
 }
 
 
-/* FIELDSET */
+/* MAIN HEADING */
 
-fieldset {
-    background: rgba(224, 242, 241, 0.65);
-    border: 2px solid #80cbc4;
+header h1 {
+    font-size: 50px;
+    font-weight: 800;
+
+    background: linear-gradient(
+        90deg,
+        #ffffff,
+        #ffe88a,
+        #42ffe0
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+
+    text-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
 }
 
-legend {
-    font-family: 'Playfair Display', serif;
-    font-weight: 700;
-}
 
+/* TAGLINE BELOW HEADING */
 
-/* TABLE FONT */
+header p {
+    color: #ffffff;
 
-table {
-    font-family: 'Poppins', sans-serif;
-}
-
-th {
+    font-size: 17px;
     font-weight: 600;
+
     letter-spacing: 1px;
-}
 
-td {
-    font-weight: 400;
-}
-
-
-/* FOOTER */
-
-footer {
-    background: rgba(0, 55, 48, 0.95);
-    font-family: 'Poppins', sans-serif;
-    letter-spacing: 1px;
+    text-shadow: 0 2px 8px #001b2d;
 }
 
 
@@ -415,16 +606,132 @@ footer {
 
 @media screen and (max-width: 768px) {
 
+    header {
+        min-height: 180px;
+    }
+
     header h1 {
-        font-size: 42px;
+        font-size: 36px;
     }
 
-    section h2 {
-        font-size: 26px;
+    header p {
+        font-size: 13px;
     }
 
-    body {
-        background-attachment: scroll;
+}
+/* =================================
+   HEADER DECORATION
+================================= */
+
+header {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* SEA EMOJI - LEFT CORNER */
+
+header::before {
+    content: "🌊";
+
+    position: absolute;
+    left: 35px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 55px;
+
+    filter: drop-shadow(0 0 12px #00eaff);
+}
+
+
+/* MOUNTAIN EMOJI - RIGHT CORNER */
+
+header::after {
+    content: "🏔️";
+
+    position: absolute;
+    right: 35px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    font-size: 55px;
+
+    filter: drop-shadow(0 0 12px #8dffca);
+}
+/* =================================
+   YOUR TRIP PLAN - GLOWING BULB
+================================= */
+
+#trip-plan h2::before {
+    content: "💡";
+
+    display: inline-block;
+
+    margin-right: 15px;
+
+    font-size: 32px;
+
+    filter: drop-shadow(0 0 8px #ffff00);
+
+    animation: bulbGlow 1.5s infinite alternate;
+}
+
+
+/* BULB GLOW ANIMATION */
+
+@keyframes bulbGlow {
+
+    from {
+        filter: drop-shadow(0 0 3px #ffff00);
+        transform: scale(1);
+    }
+
+    to {
+        filter: drop-shadow(0 0 18px #fff700);
+        transform: scale(1.15);
+    }
+
+}
+/* =================================
+   ESTIMATED EXPENSES - MONEY EMOJI
+================================= */
+
+#trip-plan h3:last-of-type::before {
+
+    content: "💰";
+
+    display: inline-block;
+
+    margin-right: 12px;
+
+    font-size: 27px;
+
+    filter: drop-shadow(0 0 8px #ffd700);
+
+}
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    header::before {
+        left: 10px;
+        font-size: 25px;
+    }
+
+    header::after {
+        right: 10px;
+        font-size: 25px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header p {
+        font-size: 11px;
     }
 
 }
